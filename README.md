@@ -28,3 +28,19 @@ HR ran hiring from a shared Google Sheet and WhatsApp. Applications, task deadli
 ## My role
 
 Designed and built the system end to end: WordPress plugin, Node.js API, desktop app, Apps Script automations and the release pipeline.
+
+## Screenshots
+
+Candidate names and salaries are blurred.
+
+**Pipeline**: every candidate from new application to hire, with overdue tasks flagged
+![Pipeline](pipeline.png)
+
+**Dashboard**: hiring funnel, applications by month and results per position
+![Dashboard](dashboard.png)
+
+**Careers page**: HR chooses which roles show on the website and edits each job page
+![Careers page](careers-page.png)
+
+**System**: scheduled automations, nightly backups, health checks and self-updating app
+![System](system.png)
